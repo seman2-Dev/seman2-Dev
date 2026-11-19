@@ -1,25 +1,71 @@
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="full">
 
+<div align="center">
 
-![Header](./banner/banner.png)
+![Md Semanto Bolbol banner](https://gitfolio-md.vercel.app/api/banner?title=Md+Semanto+Bolbol&subtitle=Full-stack+developer+%C2%B7+Open-source+enthusiast&template=terminal&theme=midnight)
+
+</div>
 
 <p align="center">
-<a href="https://github.com/seman2-Dev/">
-<img src="https://github-widgetbox.vercel.app/api/profile?username=seman2-Dev&data=followers,repositories,stars,commits&theme=dark" alt="GitHub WidgetBox" width="800"></a>
+  <a href="https://www.linkedin.com/in/md-semanto-bolbol">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://discord.com/users/1532663992601018547">
+    <img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  &nbsp;
+  <a href="https://seman2.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-18181B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
 </p>
 
-# <p align="center"> 👋 Assalamu-alaikum, I'm ***MD SEMANTO BOLBOL*** </p>
+# <p align="center"> 👋 Assalamu-alaikum, I'm ***SEMANTO*** </p>
 
-### <p align="center">🚀 About Me</p>
-I'm a passionate ***Learner*** with a strong interest in ***Software Development***. I love building scalable, efficient, and user-friendly solutions. Currently exploring ***Next.js***.
+## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="30" /> About Me - Full-Stack Developer 🎯
 
-- 🔭 I’m currently working on ***Halaliat Shop***
-- 🌱 I’m currently learning ***React***
-- 👯 I’m looking to collaborate on **[open-source projects/ideas]**
-- 💬 Ask me about ***HTML5, CSS, JavaScript, TypScript,React***
-- 📫 How to reach me: **seman2.1206@proton.me**
-- ⚡ Fun fact: ***Life has no undo button and death has no restart!***
-<br>
+```typescript
+class Seman2 extends SoftwareDeveloper {
+  readonly role: string = "Full-Stack Web Developer";
+  readonly education: string = "Diploma in Computer Science & Technology";
+  readonly location: string = "Bangladesh 🇧🇩";
+
+  currentFocus: string[] = [
+    "💻 Full-Stack Development with Next.js",
+    "⚛️ React, TypeScript & Modern JavaScript",
+    "🎨 Responsive UI/UX with Tailwind CSS",
+    "🔗 Backend Development & REST API Integration",
+    "🗄️ Database Design with MongoDB",
+    "🔐 Web Security & Secure Coding Practices",
+    "🐧 Linux, Git & Open-Source Technologies"
+  ];
+
+  techStack: Record<string, string[]> = {
+    frontend: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js"],
+    backend: ["Node.js", "Express.js", "REST APIs"],
+    database: ["MongoDB"],
+    tools: ["Git", "GitHub", "VS Code", "Ubuntu"]
+  };
+
+  careerGoals: string[] = [
+    "🚀 Become a skilled Full-Stack Software Engineer",
+    "🔐 Specialize in Cybersecurity",
+    "🧠 Develop strong problem-solving skills",
+    "🌍 Build secure, scalable & impactful applications"
+  ];
+
+  philosophy: string =
+    "Explore deeply. Understand fundamentally. Build intelligently.";
+
+  getMotivation(): string {
+    return "Turning curiosity into knowledge, " +
+           "and knowledge into meaningful solutions. 🚀";
+  }
+}
+
+const me = new Seman2();
+console.log(me.getMotivation());
+```
 
 <div align="center" style="width: 100%; padding: 20px; background: #000; border-radius: 12px;">
 
@@ -28,135 +74,58 @@ I'm a passionate ***Learner*** with a strong interest in ***Software Development
     &nbsp;Tech Stack&nbsp;
     <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30">
   </h2>
+
 <div align="center">
-  <table>
+
+<table>
   <tr>
-    <td align="center" valign="middle" width="35%">
-      <h3>💻 Programming Languages</h3>
-    </td>
-    <td align="center" valign="middle" width="65%">
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=js,ts" />
-      </a>
-    </td>
+    <td align="center" valign="middle" width="32%"><b>💻 Languages</b></td>
+    <td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=js,ts&theme=dark" alt="Languages"/></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="32%"><b>🌐 Frameworks &amp; Web</b></td>
+    <td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind&theme=dark" alt="Frameworks &amp; Web"/></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="32%"><b>🗄️ Databases</b></td>
+    <td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=mysql,mongodb,nodejs&theme=dark" alt="Databases"/></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="32%"><b>☁️ Cloud &amp; DevOps</b></td>
+    <td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=docker,azure,netlify,vercel,github-actions&theme=dark" alt="Cloud &amp; DevOps"/></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="32%"><b>⚙️ Tools</b></td>
+    <td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows&theme=dark" alt="Tools"/></td>
   </tr>
 
-  <tr>
-    <td align="center" valign="middle">
-      <h3>🌐 Web Development</h3>
-    </td>
-    <td align="center" valign="middle">
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,vite" />
-      </a>
-    </td>
-  </tr>
+</table>
 
-  <tr>
-    <td align="center" valign="middle">
-      <h3>🗄️ Databases</h3>
-    </td>
-    <td align="center" valign="middle">
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=mysql,mongodb,nodejs" />
-      </a>
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="middle">
-      <h3>☁️ Cloud & DevOps</h3>
-    </td>
-    <td align="center" valign="middle">
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=azure,netlify,vercel,github-actions" />
-      </a>
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="middle">
-      <h3>⚙️ Tools & Platforms</h3>
-    </td>
-    <td align="center" valign="middle">
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows" />
-      </a>
-    </td>
-  </tr>
-  </table>
 </div>
-</div>
-<br><br>
-
-# <p align="center">My Top Projects</p>
-
-### [EggSell Shop](https://github.com/seman2-Dev/eggsell_shop)
-
-**Description:** A modern static egg-selling website that allows customers to view live stock, select egg quantities, calculate prices, provide delivery information, choose payment methods, and place orders directly through WhatsApp. Includes an interactive 3D egg display and an admin panel for stock and sales management.
-
-**Tech Stack:** `HTML5` `CSS3` `JavaScript` `Three.js` `LocalStorage`
-
-**Highlights:**
-- Built an interactive 3D egg and tray display using Three.js.
-- Implemented real-time stock, sold, and available quantity updates.
-- Added dynamic price calculation with quantity and delivery charges.
-- Integrated Cash on Delivery, bKash, and Nagad payment options.
-- Implemented WhatsApp order integration for direct customer orders.
-- Added admin panel for stock and sales management.
-- Used LocalStorage for persistent stock and sales data.
-- Designed a responsive mobile-friendly interface.
-
-### [LMS-Learning Management System](https://github.com/seman2-Dev/lms_learning-managment-system)
-
-**Description:** Full-stack Learning Management System designed to streamline academic management by connecting administrators, teachers, and students through centralized tools for attendance, examinations, results, syllabus, notices, complaints, documents, and communication.
-
-**Tech Stack:** `HTML5` `Tailwind CSS` `React.js` `Node.js` `Express.js` `JavaScript`
-
-**Highlights:**
-- Built REST APIs for teacher and student management, attendance tracking, examination results, CGPA, notices, syllabus, complaints, and teacher ratings.
-- Implemented separate academic workflows for administrators, teachers, and students, including performance tracking and course management.
-- Added communication features with teacher-student chat and notification hooks for attendance, examination results, and live classes.
 
 <br><br>
 
+## 📌 Featured Repositories
+
+[![seman2-Dev/gitfolio-md](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Fgitfolio-md&template=brutal&theme=forest-dark)](https://github.com/seman2-Dev/gitfolio-md) [![seman2-Dev/studio-space-frontend](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Fstudio-space-frontend&template=brutal&theme=lavender-dark)](https://github.com/seman2-Dev/studio-space-frontend) [![seman2-Dev/fixmate-client](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Ffixmate-client&template=brutal&theme=midnight)](https://github.com/seman2-Dev/fixmate-client)[![seman2-Dev/fixmate-server](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Ffixmate-server&template=brutal&theme=sunset-dark)](https://github.com/seman2-Dev/fixmate-server) 
+
+
+<br><br>
+
+## 📊 GitHub Statistics
+
+[![Md Semanto Bolbol's GitHub stats](https://gitfolio-md.vercel.app/api/stats?user=seman2-Dev&template=chips&theme=sky-dark)](https://github.com/seman2-Dev)
 
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Tilt+Prism&size=30&pause=1000&color=0FF75B&center=true&vCenter=true&width=800&height=80&lines=Time+spent+on+GitHub" alt="Typing SVG" /></a>
 </p>
 
-<div align="center">
-</div>
+[![Contribution activity](https://gitfolio-md.vercel.app/api/activity?user=seman2-Dev&template=columns&theme=midnight)](https://github.com/seman2-Dev)
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=seman2-Dev" width="100%"/>
-    </td>
-    <td align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=seman2-Dev&theme=dark&background=0D1117&border=1F6F78&stroke=1F6F78&ring=4DD0E1&fire=4CAF78&currStreakLabel=4DD0E1&sideLabels=9FE2BF&currStreakNum=E8F5E9&sideNums=B7DCC8&dates=6B7C85" alt="GitHub Streak" />
-    </td>
-    <td align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=seman2-Dev&theme=github_dark" width="100%"/>
-    </td>
-  </tr>
-</table>
-
-<br><br>
-
-<p align="center">
-<a target="_blank" href="https://linkedin.com/in/seman2-Dev"><img width="50px" src="https://i.ibb.co/y5PbksN/Linkedin.png" alt="Linkedin" border="0"></a>
- <a target="_blank" href="https://facebook.com/seman2-Dev"><img width="50px" src="https://i.ibb.co/mCWS8dP/Facebook.png" alt="Facebook" border="0"></a>
-<a target="_blank" href="https://youtube.com/seman2-Dev"><img width="50px" src="https://i.ibb.co/R0f8dFN/youtube.png" alt="Youtube" border="0"></a>
-<a target="_blank" href="https://twitter.com/seman2-Dev"><img width="50px" src="https://i.ibb.co/CmSvDh4/Twitter.png" alt="Twitter" border="0"></a>
-<a target="_blank" href="https://instagram.com/seman2-Dev"><img width="50px" src="https://i.ibb.co/HNZ3rrt/Insta-Gram.png" alt="InstaGram" border="0"></a>
-<a target="_blank" href="https://pinterest.com/seman2-Dev"><img width="50px" src="https://i.ibb.co/q9NZdzG/Pinterest.png" alt="Pinterest" border="0"></a>
- </p>
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="full">
 
 <p align="center">
   <a href="#top">
     <img src="https://img.shields.io/badge/Back%20to%20Top-a11477?style=for-the-badge" alt="Back to top button" />
   </a>
 </p>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="full">
