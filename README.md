@@ -107,7 +107,7 @@ console.log(me.getMotivation());
 
 ## 📌 Featured Repositories
 
-[![seman2-Dev/gitfolio-md](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Fgitfolio-md&template=brutal&theme=forest-dark)](https://github.com/seman2-Dev/gitfolio-md) [![seman2-Dev/studio-space-frontend](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Fstudio-space-frontend&template=brutal&theme=lavender-dark)](https://github.com/seman2-Dev/studio-space-frontend) [![seman2-Dev/fixmate-client](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Ffixmate-client&template=brutal&theme=midnight)](https://github.com/seman2-Dev/fixmate-client)[![seman2-Dev/fixmate-server](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Ffixmate-server&template=brutal&theme=sunset-dark)](https://github.com/seman2-Dev/fixmate-server) 
+[![seman2-Dev/gitfolio-md](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Fgitfolio-md&template=brutal&theme=forest-dark)](https://github.com/seman2-Dev/gitfolio-md) [![seman2-Dev/studio-space-frontend](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Fstudio-space-frontend&template=brutal&theme=lavender-dark)](https://github.com/seman2-Dev/studio-space-frontend) [![seman2-Dev/fixmate-client](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Ffixmate-client&template=brutal&theme=midnight)](https://github.com/seman2-Dev/fixmate-client)[![seman2-Dev/fixmate-server](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Ffixmate-server&template=brutal&theme=midnight)](https://github.com/seman2-Dev/fixmate-server) 
 
 
 <br><br>
@@ -124,8 +124,9 @@ console.log(me.getMotivation());
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="full">
 
-<p align="center">
-  <a href="#top">
-    <img src="https://img.shields.io/badge/Back%20to%20Top-a11477?style=for-the-badge" alt="Back to top button" />
-  </a>
-</p>
+<div align="center">
+
+[![Back to top](https://img.shields.io/badge/-Back_to_Top-1e90ff?style=for-the-badge&logoColor=white)](#top)
+
+</div>
+
