@@ -107,7 +107,7 @@ console.log(me.getMotivation());
 
 ## 📌 Featured Repositories
 
-[![seman2-Dev/gitfolio-md](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Fgitfolio-md&template=brutal&theme=forest-dark)](https://github.com/seman2-Dev/gitfolio-md) [![seman2-Dev/studio-space-frontend](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Fstudio-space-frontend&template=brutal&theme=lavender-dark)](https://github.com/seman2-Dev/studio-space-frontend) [![seman2-Dev/fixmate-client](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Ffixmate-client&template=brutal&theme=midnight)](https://github.com/seman2-Dev/fixmate-client)[![seman2-Dev/fixmate-server](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Ffixmate-server&template=brutal&theme=midnight)](https://github.com/seman2-Dev/fixmate-server) 
+[![seman2-Dev/web-dev-journey](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Fweb-dev-journey&template=brutal&theme=forest-dark)](https://github.com/seman2-Dev/web-dev-journey) [![seman2-Dev/cybersecurity-learning-journey](https://gitfolio-md.vercel.app/api/card?repo=seman2-Dev%2Fcybersecurity-learning-journey&template=brutal&theme=sky-dark)](https://github.com/seman2-Dev/cybersecurity-learning-journey) 
 
 
 <br><br>
